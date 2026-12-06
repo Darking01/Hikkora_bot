@@ -1,7 +1,7 @@
 <<<<<<< HEAD
 # HikkoraBot 
 
-Bot de Telegram que responde preguntas sobre administración de proyectos de software (Scrum, planificación, riesgos, cronogramas, roles) usando ejemplos de **Hikkora**, una app móvil para registrar rutas de senderismo y ascensos a volcanes en Centroamérica.
+Bot de Telegram que responde preguntas sobre administración de proyectos de software (Scrum, planificación, riesgos, cronogramas, roles) usando ejemplos de **Hikkora**.
 
 **Autor:** Carlos Fuentes  
 **Universidad:** CEUTEC  
