@@ -6,7 +6,7 @@ Bot de Telegram que responde preguntas sobre administración de proyectos de sof
 **Autor:** Carlos Fuentes  
 **Universidad:** CEUTEC  
 **Clase:** Ingenieria de Software
-**Catedrático:** Ingeniero Nones
+**Catedratico:** Mario Nones
 **Demo:** 
 
 ---
